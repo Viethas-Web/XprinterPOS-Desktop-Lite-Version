@@ -140,7 +140,7 @@
         "state": "uploaded",
         "size": 375,
         "digest": "sha256:45efdc0e7df6342643238e984b22de27c3891a442ffa8df90e5f24a186b8df57",
-        "download_count": 260,
+        "download_count": 280,
         "created_at": "2026-11-04T08:37:12Z",
         "updated_at": "2026-11-04T08:37:13Z",
         "browser_download_url": "https://github.com/Viethas-Web/XprinterPOS-Desktop-Lite-Version/releases/download/v1.0.6/latest.yml"
@@ -176,7 +176,7 @@
         "state": "uploaded",
         "size": 149553376,
         "digest": "sha256:022596dd72fb21f11d28307d023188475d7c8999cfe03409193cc968ccfbe8ae",
-        "download_count": 1,
+        "download_count": 2,
         "created_at": "2026-11-04T08:37:13Z",
         "updated_at": "2026-12-08T01:23:47Z",
         "browser_download_url": "https://github.com/Viethas-Web/XprinterPOS-Desktop-Lite-Version/releases/download/v1.0.6/XPRINTER-POS-Lite-1.0.6-windows-x64.exe"
@@ -212,7 +212,7 @@
         "state": "uploaded",
         "size": 156316,
         "digest": "sha256:b0918dffb7544f65c7e15f23b8f46a6444fa1ec7859f2aeb31d3ee1817262025",
-        "download_count": 0,
+        "download_count": 1,
         "created_at": "2026-11-04T08:37:26Z",
         "updated_at": "2026-12-08T01:23:47Z",
         "browser_download_url": "https://github.com/Viethas-Web/XprinterPOS-Desktop-Lite-Version/releases/download/v1.0.6/XPRINTER-POS-Lite-1.0.6-windows-x64.exe.blockmap"
@@ -471,7 +471,7 @@
         "state": "uploaded",
         "size": 156655,
         "digest": "sha256:18e631a11620dd072bdd7cfee4044b03264349490f78203ff8a67b4473e212f3",
-        "download_count": 10,
+        "download_count": 11,
         "created_at": "2026-08-25T10:09:56Z",
         "updated_at": "2026-08-25T10:09:56Z",
         "browser_download_url": "https://github.com/Viethas-Web/XprinterPOS-Desktop-Lite-Version/releases/download/v1.0.5/XPRINTER-POS-Lite-1.0.5-windows-x64.exe.blockmap"
@@ -811,7 +811,7 @@
     "immutable": false,
     "prerelease": false,
     "created_at": "2026-06-24T08:14:02Z",
-    "updated_at": "2026-06-30T02:03:54Z",
+    "updated_at": "2026-12-10T07:52:00Z",
     "published_at": "2026-06-26T04:18:35Z",
     "assets": [
       {
@@ -1029,6 +1029,42 @@
         "created_at": "2026-06-30T02:03:42Z",
         "updated_at": "2026-06-30T02:03:54Z",
         "browser_download_url": "https://github.com/Viethas-Web/XprinterPOS-Desktop-Lite-Version/releases/download/v1.0.3/XPRINTER.POS.Lite-1.0.3-windows-x64.rar"
+      },
+      {
+        "url": "https://api.github.com/repos/Viethas-Web/XprinterPOS-Desktop-Lite-Version/releases/assets/859277678",
+        "id": 859277678,
+        "node_id": "RA_kwDOSqE9ns4zN4lu",
+        "name": "XprinterPOS-Lite-1.0.3.apk",
+        "label": null,
+        "uploader": {
+          "login": "khanhle123",
+          "id": 50916040,
+          "node_id": "MDQ6VXNlcjUwOTE2MDQw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/50916040?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/khanhle123",
+          "html_url": "https://github.com/khanhle123",
+          "followers_url": "https://api.github.com/users/khanhle123/followers",
+          "following_url": "https://api.github.com/users/khanhle123/following{/other_user}",
+          "gists_url": "https://api.github.com/users/khanhle123/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/khanhle123/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/khanhle123/subscriptions",
+          "organizations_url": "https://api.github.com/users/khanhle123/orgs",
+          "repos_url": "https://api.github.com/users/khanhle123/repos",
+          "events_url": "https://api.github.com/users/khanhle123/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/khanhle123/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "content_type": "application/vnd.android.package-archive",
+        "state": "uploaded",
+        "size": 117324593,
+        "digest": "sha256:c5a21113e8e476c549f486b95f924b079ce92844bc333ec3647f66668c8d7f57",
+        "download_count": 0,
+        "created_at": "2026-12-10T07:51:49Z",
+        "updated_at": "2026-12-10T07:52:00Z",
+        "browser_download_url": "https://github.com/Viethas-Web/XprinterPOS-Desktop-Lite-Version/releases/download/v1.0.3/XprinterPOS-Lite-1.0.3.apk"
       }
     ],
     "tarball_url": "https://api.github.com/repos/Viethas-Web/XprinterPOS-Desktop-Lite-Version/tarball/v1.0.3",
@@ -1320,7 +1356,7 @@
         "state": "uploaded",
         "size": 117324985,
         "digest": "sha256:f41710772a9b1949fdec2d7f3c3c15bfedbdcb4860a3bfb22ce6715d6759730b",
-        "download_count": 9,
+        "download_count": 10,
         "created_at": "2026-11-04T09:26:20Z",
         "updated_at": "2026-11-04T09:26:32Z",
         "browser_download_url": "https://github.com/Viethas-Web/XprinterPOS-Desktop-Lite-Version/releases/download/v1.0.2/XprinterPOS-Lite-1.0.2.apk"
